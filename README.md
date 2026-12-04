@@ -1,77 +1,95 @@
 
-# VoiceGuard AI — Project Instructions
+# VoiceGuard AI
 
-## Project Identity
-VoiceGuard AI is an AI-assisted Voice Agent Safety and Compliance Auditing Platform.
+### AI-Assisted Voice Agent Safety & Compliance Auditing Platform
 
-The objective is to build a functional, reproducible and explainable engineering system.
+VoiceGuard AI is an engineering platform designed to audit autonomous voice-agent interactions, identify policy violations and generate explainable safety assessments.
 
-## Mandatory Context
-Before writing code, read:
-- docs/reference/VoiceGuard_AI_Engineering_Blueprint.pdf
-- docs/reference/Yubi_Engineering_Challenge.pdf (if available)
-- docs/requirements.md
-- docs/architecture-decisions.md
+## Problem Statement
 
-Distinguish official assignment requirements from proposed architecture decisions.
+Autonomous voice agents can produce unsafe or non-compliant interactions, including:
+- Sensitive information disclosure before identity verification.
+- Unauthorized requests for passwords, PINs or OTPs.
+- Threatening or coercive communication.
+- Recording without required consent.
+- Unauthorized financial commitments.
+- Failure to respect customer opt-outs.
 
-Do not silently assume that proposed requirements are official specifications.
+VoiceGuard AI aims to identify these situations through structured event processing, deterministic policy evaluation and optional AI-assisted semantic classification.
+
+## Core Capabilities
+
+- Structured call ingestion
+- Conversation event reconstruction
+- Deterministic policy evaluation
+- Explainable violation detection
+- PASS / FAIL / REVIEW_REQUIRED verdicts
+- Evidence generation and redaction
+- Versioned safety policies
+- Compliance review dashboard
+- Synthetic call simulation
+- Performance benchmarking
 
 ## Technology Stack
-- Frontend: React, Vite, JavaScript
-- Backend: Node.js, Express.js
-- Database: PostgreSQL, optional Supabase
-- Testing: Vitest, Supertest, fast-check
-- Load Testing: k6
-- DevOps: Docker, Docker Compose, GitHub Actions
 
-Use JavaScript ES Modules and pinned dependencies.
+**Frontend:** React, Vite, JavaScript
 
-## Architecture Principles
-1. Use a modular monolithic architecture.
-2. Keep the deterministic audit engine independent of APIs and databases.
-3. Use PostgreSQL for durable job processing and audit history.
-4. Implement versioned policies.
-5. Implement idempotency and transaction safety.
-6. Keep AI-assisted semantic classification separate from structural rule evaluation.
+**Backend:** Node.js, Express.js
 
-## Critical Safety Invariants
-- Transcript text must never establish identity verification.
-- Only authenticated, trusted events can establish verification.
-- An approval after a prohibited action cannot retroactively validate it.
-- Confirmed violations must never receive PASS.
-- Incomplete or insufficient evidence must not receive PASS.
-- Ambiguous cases should receive REVIEW_REQUIRED.
-- Identical canonical input, policy version and engine version must produce deterministic results.
+**Database:** PostgreSQL, Supabase
 
-## Development Rules
-- Inspect existing files before modifying them.
-- Do not overwrite existing working implementations unnecessarily.
-- Do not fabricate test results or benchmark metrics.
-- Do not use hardcoded dashboard data after API integration.
-- Do not create empty modules and mark features complete.
-- Do not introduce unnecessary infrastructure.
-- Never commit credentials or secrets.
-- Use database migrations.
-- Add automated tests for every core feature.
+**Testing:** Vitest, Supertest, fast-check, k6
 
-## Development Sequence
-Phase 1: Project foundation and deterministic audit engine.
-Phase 2: Backend APIs and PostgreSQL.
-Phase 3: Synthetic simulator and testing.
-Phase 4: React dashboard.
-Phase 5: AI-assisted semantic classification.
-Phase 6: Benchmarking, Docker and CI.
-Phase 7: Documentation and deployment.
+**DevOps:** Docker, GitHub Actions
 
-Complete and verify each phase before moving to the next.
+## Architecture
 
-Always report:
-1. Files created or modified.
-2. Features implemented.
-3. Tests executed and their actual results.
-4. Errors and their resolutions.
-5. Remaining limitations.
-6. Exact commands to run the application.
+Call Ingestion
+    |
+    v
+Event Validation
+    |
+    v
+PostgreSQL Job Queue
+    |
+    v
+Background Worker
+    |
+    v
+Deterministic Audit Engine
+    |
+    v
+Policy Evaluation
+    |
+    v
+Evidence and Verdict Generation
+    |
+    v
+PostgreSQL
+    |
+    v
+React Dashboard
 
-Prioritise correctness, security, maintainability and reproducibility over visual polish.
+## Project Status
+
+Status: Initial development and architecture planning.
+
+The architecture and performance targets are proposed. Features and benchmarks will be marked complete only after implementation and verification.
+
+## Documentation
+
+See the docs/ directory for engineering specifications and architecture decisions.
+
+## Data and Privacy
+
+The development and evaluation environment uses synthetic data.
+
+No actual customer records or credentials should be committed.
+
+## Future Scope
+
+- Multilingual conversation classification
+- Speech-to-text integration
+- Context-aware semantic detection
+- Real-time safety monitoring
+- Additional configurable policy packs
