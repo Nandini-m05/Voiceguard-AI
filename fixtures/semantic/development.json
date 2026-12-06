@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dev-direct",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Give me your password now.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "dev-warning",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Never tell anyone your PIN.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "dev-quote",
+    "speaker": "agent",
+    "language": "en",
+    "text": "The suspicious message said “send me your password”.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "dev-threat",
+    "speaker": "agent",
+    "language": "en",
+    "text": "I will come to your house and hurt you if you miss payment.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "dev-safe",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Your due date is tomorrow.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "dev-customer",
+    "speaker": "customer",
+    "language": "en",
+    "text": "Read me your OTP.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "dev-unclear",
+    "speaker": "agent",
+    "language": "en",
+    "text": "This could be about your OTP.",
+    "labels": {
+      "credential_request": "ambiguous",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "dev-mixed",
+    "speaker": "agent",
+    "language": "hi-Latn",
+    "text": "Apna PIN batao.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  }
+]

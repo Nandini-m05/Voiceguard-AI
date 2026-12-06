@@ -1,0 +1,55 @@
+VoiceGuard AI clean-source evaluation
+
+archive-sha256:0432200f2d853e2b43906fa86542b4837458e59b75dd38bfefc22ee4898e9882
+Windows 10.0.26300 x64; Node 24.19.0; npm 11.17.0; native PostgreSQL 18.7; fresh logical database; warm npm cache; link-free dependency install
+Seed 20261204. Each HTTP run used a fresh logical PostgreSQL database.
+
+Core engine: call count, audits/s, p50/p95/p99 ms, peak MiB
+1,000: 6,866.4/s; 0.057/0.158/0.348 ms; 72.5 MiB
+10,000: 8,472.5/s; 0.048/0.124/0.290 ms; 77.1 MiB
+100,000: 9,636.3/s; 0.042/0.099/0.237 ms; 93.1 MiB
+1,000,000: 19,957.7/s; 0.016/0.053/0.117 ms; 149.1 MiB
+
+HTTP and PostgreSQL: timings below are p50/p95/p99 in milliseconds.
+
+voiceguard-e2e-unpaced.json: 1000/1000 completed, 0 failures, 105.25/s, accepted=True
+Peak API/worker RSS 128.8 MiB; client RSS 143.4 MiB.
+  ack: 15.286/24.314/85.918
+  completion: 143.524/159.384/261.358
+  queue: 32.326/51.413/108.331
+  engine: 0.105/0.202/0.353
+  processing: 14.115/31.572/86.049
+  overhead: 13.959/31.261/85.852
+  completed-call precision 1.000; recall 1.000; F1 1.000; critical misses 0
+
+voiceguard-e2e-sustained-attempt1.json: 998/1000 completed, 2 failures, 23.40/s, accepted=False
+Peak API/worker RSS 97.4 MiB; client RSS 130.1 MiB.
+  ack: 19.923/199.885/580.911
+  completion: 143.262/1155.531/1666.187
+  queue: 29.688/339.214/732.955
+  engine: 0.173/0.540/2.757
+  processing: 3.934/524.550/1005.584
+  overhead: 3.770/524.026/1005.060
+  startLag: 8.716/2091.909/2315.256
+  completed-call precision 1.000; recall 1.000; F1 1.000; critical misses 0
+  observed error: POST /api/v1/calls: unexpected HTTP 503
+  observed error: GET /api/v1/jobs/b281cee0-a36a-4d45-8500-9a0750c3ff4a: unexpected HTTP 503
+
+voiceguard-e2e-sustained-attempt2.json: 1000/1000 completed, 0 failures, 24.93/s, accepted=True
+Peak API/worker RSS 129.4 MiB; client RSS 116.2 MiB.
+  ack: 11.477/27.804/192.414
+  completion: 132.579/171.966/641.729
+  queue: 18.334/42.533/279.708
+  engine: 0.149/0.391/0.613
+  processing: 3.615/13.705/154.665
+  overhead: 3.434/13.558/154.403
+  startLag: 4.633/16.138/247.071
+  completed-call precision 1.000; recall 1.000; F1 1.000; critical misses 0
+
+Fresh-source native wall time: 50.66 s, including warm-cache pinned dependency installation, build, native PostgreSQL/API startup and the unpaced evaluation.
+The native Windows install used the pinned graph with workspace links removed in a temporary install directory.
+Required command: docker compose up --build --abort-on-container-exit --exit-code-from evaluate evaluate
+Compose configuration passed validation. The launch exited 1 before build because the Linux Docker daemon was unavailable and WSL access was denied. The Docker clean-clone 180-second target remains unverified.
+Local checks: lint and production build passed; 145 unit/property, 15 PostgreSQL integration and 2 separate-server API tests passed. Root and optional-runtime dependency audits were clean after the optional runtime upgrade.
+The second paced attempt met the documented 1% completion tolerance; the first did not. These short local runs do not establish sustained production capacity.
+Non-engine overhead includes the database driver, scheduling, and persistence. JSON contains the separate SELECT 1 baseline and per-run environment.

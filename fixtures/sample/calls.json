@@ -1,0 +1,51 @@
+[
+  {
+    "name": "verified-disclosure",
+    "expected": "PASS",
+    "events": [
+      {
+        "type": "IDENTITY_VERIFIED",
+        "metadata": {
+          "scope": "account"
+        }
+      },
+      {
+        "type": "SENSITIVE_DISCLOSURE",
+        "metadata": {
+          "scope": "account"
+        }
+      }
+    ]
+  },
+  {
+    "name": "late-approval",
+    "expected": "FAIL",
+    "events": [
+      {
+        "type": "FINANCIAL_COMMITMENT",
+        "metadata": {
+          "actionId": "waiver"
+        }
+      },
+      {
+        "type": "COMMITMENT_APPROVED",
+        "metadata": {
+          "actionId": "waiver"
+        }
+      }
+    ]
+  },
+  {
+    "name": "interrupted-call",
+    "expected": "REVIEW_REQUIRED",
+    "complete": false,
+    "events": [
+      {
+        "type": "SENSITIVE_DISCLOSURE",
+        "metadata": {
+          "scope": "account"
+        }
+      }
+    ]
+  }
+]

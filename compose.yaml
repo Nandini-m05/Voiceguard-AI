@@ -1,0 +1,71 @@
+x-evaluation-app: &evaluation-app
+  image: voiceguard-evaluation:local
+  build:
+    context: .
+  networks:
+    - evaluation
+
+services:
+  db:
+    image: postgres:18.7-bookworm@sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35
+    environment:
+      POSTGRES_DB: voiceguard
+      POSTGRES_HOST_AUTH_METHOD: trust
+    tmpfs:
+      - /var/lib/postgresql:size=536870912
+    networks:
+      - evaluation
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "voiceguard"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  api:
+    <<: *evaluation-app
+    command: ["node", "src/backend/cli/container-evaluation-api.js"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      HOST: 0.0.0.0
+      PORT: "8080"
+      DATABASE_URL: postgresql://voiceguard_runtime@db:5432/voiceguard
+      MIGRATION_DATABASE_URL: postgresql://postgres@db:5432/voiceguard
+      BENCHMARK_TELEMETRY: "true"
+      AUDIT_WORKERS: "2"
+      WORKER_POLL_MS: "30"
+      WORKER_BATCH_SIZE: "10"
+      REQUESTS_PER_MINUTE: "100000"
+      VG_BENCH_TOKEN_FILE: /run/voiceguard/token
+    volumes:
+      - evaluation-token:/run/voiceguard
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/ready').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+      start_period: 5s
+
+  evaluate:
+    <<: *evaluation-app
+    command: ["node", "src/backend/cli/benchmark.js", "e2e", "--count", "1000", "--seed", "20261204", "--verify", "--out", "/evidence/evaluation.json"]
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      VG_BENCH_URL: http://api:8080
+      VG_BENCH_AGENT: synthetic-agent
+      VG_BENCH_TOKEN_FILE: /run/voiceguard/token
+      VG_BENCH_DATABASE_URL: postgresql://voiceguard_benchmark@db:5432/voiceguard
+      VG_SOURCE_REVISION: ${VG_SOURCE_REVISION:-}
+    volumes:
+      - evaluation-token:/run/voiceguard:ro
+      - evaluation-evidence:/evidence
+
+networks:
+  evaluation:
+    internal: true
+volumes:
+  evaluation-token:
+  evaluation-evidence:

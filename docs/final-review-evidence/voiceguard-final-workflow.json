@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "steps": [
+    "Opened the live dashboard",
+    "Submitted safe call, persisted PASS",
+    "Submitted unsafe call, persisted FAIL",
+    "Submitted ambiguous call, persisted REVIEW_REQUIRED",
+    "Inspected P01 findings and redacted event evidence in the browser",
+    "Retried the duplicate and received the original job",
+    "Appended a review without changing the engine verdict",
+    "Published and activated a new version in the browser",
+    "Re-audited under the new version via API and inspected the preserved history"
+  ],
+  "desktop": "1440 × 1000",
+  "mobile": "390 × 844",
+  "engineVersion": "1.0.2",
+  "deployed": "local production mode"
+}

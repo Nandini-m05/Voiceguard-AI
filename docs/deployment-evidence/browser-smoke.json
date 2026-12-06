@@ -1,0 +1,1 @@
+{"passed":true,"desktop":"1440 × 1000","mobile":"390 × 844","checks":["cross-origin API and auth","SPA audit deep link","unsafe and safe audit display","reviewer can append","original FAIL preserved","read-only writes hidden","mobile menu and layout","no HTTP errors"]}

@@ -1,0 +1,15 @@
+.git
+**/node_modules
+**/dist
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+coverage
+benchmark-output
+outputs
+work
+**/*.log
+tools/semantic-transformer
+.github

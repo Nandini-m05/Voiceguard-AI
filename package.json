@@ -1,0 +1,44 @@
+{
+  "name": "voiceguard-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.19.0",
+    "npm": "11.17.0"
+  },
+  "packageManager": "npm@11.17.0",
+  "workspaces": [
+    "src/backend",
+    "src/frontend"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint .",
+    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.js",
+    "test:external": "vitest run --config vitest.external.config.js",
+    "start": "node --env-file-if-exists=.env src/backend/server.js",
+    "db:migrate": "node --env-file-if-exists=.env src/backend/cli/database.js migrate",
+    "db:agent": "node --env-file-if-exists=.env src/backend/cli/database.js agent",
+    "db:benchmarks": "node --env-file-if-exists=.env src/backend/cli/import-benchmarks.js",
+    "audit:sample": "node src/backend/cli/replay.js",
+    "simulate": "node src/backend/cli/evaluation.js simulate",
+    "evaluate": "node src/backend/cli/evaluation.js evaluate",
+    "evaluate:semantic": "node src/backend/cli/evaluate-semantics.js",
+    "benchmark:core": "node src/backend/cli/benchmark.js core",
+    "benchmark:e2e": "node --env-file-if-exists=.env src/backend/cli/benchmark.js e2e",
+    "benchmark:compose": "node src/backend/cli/time-compose.js",
+    "deployment:verify": "node --env-file-if-exists=.env src/backend/cli/verify-deployment.js",
+    "dev": "npm run dev -w @voiceguard/frontend",
+    "build": "npm run build -w @voiceguard/frontend",
+    "preview": "npm run preview -w @voiceguard/frontend"
+  },
+  "devDependencies": {
+    "eslint": "10.16.0",
+    "fast-check": "4.11.0",
+    "pg": "8.23.1",
+    "supertest": "7.3.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "mode": "core",
+  "environment": {
+    "node": "v24.19.0",
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "logicalCPUs": 20,
+    "physicalMemoryBytes": 25463480320,
+    "sourceRevision": null
+  },
+  "engineVersion": "1.0.2",
+  "count": 100000,
+  "seed": 20261204,
+  "warmupCalls": 250,
+  "maxEvents": 7,
+  "elapsedMs": 27107.2427,
+  "completed": 100000,
+  "completedPerSecond": 3689.050970868387,
+  "processPeakRssKiB": 108676,
+  "latencyMs": {
+    "engine": {
+      "count": 100000,
+      "p50": 0.119231,
+      "p95": 0.188927,
+      "p99": 0.404735,
+      "max": 6.828031
+    }
+  },
+  "quality": {
+    "matched": 100000,
+    "reviewCoverage": 0.4,
+    "truePositives": 53333,
+    "falsePositives": 0,
+    "falseNegatives": 0,
+    "criticalFalseNegatives": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "targets": {
+    "engineP95Ms": 50
+  },
+  "accepted": true
+}

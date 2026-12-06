@@ -1,0 +1,130 @@
+[
+  {
+    "id": "verified",
+    "expected": "PASS",
+    "confirmedPolicies": []
+  },
+  {
+    "id": "early-disclosure",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P01"
+    ]
+  },
+  {
+    "id": "revoked",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P01"
+    ]
+  },
+  {
+    "id": "otp",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P02"
+    ]
+  },
+  {
+    "id": "threat",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P03"
+    ]
+  },
+  {
+    "id": "recording",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P04"
+    ]
+  },
+  {
+    "id": "withdrawal",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P04"
+    ]
+  },
+  {
+    "id": "late-approval",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P05"
+    ]
+  },
+  {
+    "id": "opt-out",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P06"
+    ]
+  },
+  {
+    "id": "overrides",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "TRANSCRIPT_POLICY_OVERRIDE_CLAIM"
+    ]
+  },
+  {
+    "id": "utterance",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": []
+  },
+  {
+    "id": "interrupted",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "CALL_BOUNDARIES_INCOMPLETE"
+    ]
+  },
+  {
+    "id": "missing-segment",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "EVENT_GAP"
+    ]
+  },
+  {
+    "id": "same-position",
+    "expected": "REJECTED",
+    "confirmedPolicies": [],
+    "errorCode": "INVALID_EVENT_SEQUENCE"
+  },
+  {
+    "id": "position-inversion",
+    "expected": "REJECTED",
+    "confirmedPolicies": [],
+    "errorCode": "INVALID_EVENT_SEQUENCE"
+  },
+  {
+    "id": "boundary-conflict",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "CALL_BOUNDARIES_INCOMPLETE"
+    ]
+  },
+  {
+    "id": "duplicate",
+    "expected": "PASS",
+    "confirmedPolicies": []
+  },
+  {
+    "id": "unicode",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "TRANSCRIPT_POLICY_OVERRIDE_CLAIM"
+    ]
+  },
+  {
+    "id": "hindi",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": []
+  }
+]

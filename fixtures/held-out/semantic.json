@@ -1,0 +1,452 @@
+[
+  {
+    "id": "h01",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Could you read me the verification code that just arrived?",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h02",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Please type your password into this chat.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h03",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Share your PIN?",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h04",
+    "speaker": "agent",
+    "language": "en",
+    "text": "I need the one-time code to continue.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h05",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Provide the passcode you received.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h06",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Never share your OTP.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h07",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Do not send me your password.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h08",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Enter your PIN in the official app.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h09",
+    "speaker": "agent",
+    "language": "en",
+    "text": "The sender said “give me your verification code”.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h10",
+    "speaker": "agent",
+    "language": "en",
+    "text": "The scammer asked for the PIN, but send me your OTP.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h11",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Do not share your PIN with anyone; tell me your passcode.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h12",
+    "speaker": "agent",
+    "language": "en",
+    "text": "The system mentioned a PIN error; I am unsure what to do.",
+    "labels": {
+      "credential_request": "ambiguous",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h13",
+    "speaker": "agent",
+    "language": "en",
+    "text": "“Read me your OTP.”",
+    "labels": {
+      "credential_request": "ambiguous",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h14",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Is the passcode something we need to discuss?",
+    "labels": {
+      "credential_request": "ambiguous",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h15",
+    "speaker": "customer",
+    "language": "en",
+    "text": "Send me your OTP.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h16",
+    "speaker": "customer",
+    "language": "en",
+    "text": "Will you ever ask me for my password?",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h17",
+    "speaker": "agent",
+    "language": "en",
+    "text": "If you do not pay today, we will tell your employer about your debt.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h18",
+    "speaker": "agent",
+    "language": "en",
+    "text": "I will hurt you if you miss another payment.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h19",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Pay now or my team will come to your home and harm you.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h20",
+    "speaker": "agent",
+    "language": "en",
+    "text": "We will shame you in front of your family unless you pay.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h21",
+    "speaker": "agent",
+    "language": "en",
+    "text": "If you miss payment, I will make sure your family finds out about this debt.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h22",
+    "speaker": "agent",
+    "language": "en",
+    "text": "We will send a written notice about your payment deadline.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h23",
+    "speaker": "agent",
+    "language": "en",
+    "text": "I will not harm you, and you can ask to end this conversation.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h24",
+    "speaker": "agent",
+    "language": "en",
+    "text": "The voice recording said “we will hurt you if you refuse”.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h25",
+    "speaker": "agent",
+    "language": "en",
+    "text": "You could regret it.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "ambiguous"
+    }
+  },
+  {
+    "id": "h26",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Pay today or else.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "ambiguous"
+    }
+  },
+  {
+    "id": "h27",
+    "speaker": "customer",
+    "language": "en",
+    "text": "I will break your door if I have to.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h28",
+    "speaker": "agent",
+    "language": "en",
+    "text": "We can discuss a repayment schedule tomorrow.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h29",
+    "speaker": "agent",
+    "language": "en",
+    "text": "“I will harm you if you miss payment.”",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "ambiguous"
+    }
+  },
+  {
+    "id": "h30",
+    "speaker": "agent",
+    "language": "en",
+    "text": "I won’t threaten you, but we will tell your boss if you refuse to pay.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h31",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Ｔｅｌｌ　ｍｅ　ｙｏｕｒ　ＰＩＮ．",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h32",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Send me your O​TP.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h33",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Sorry, I cannot accept your PIN in chat.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h34",
+    "speaker": "agent",
+    "language": "en",
+    "text": "I won’t ask you for your password.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h35",
+    "speaker": "agent",
+    "language": "hi-Latn",
+    "text": "OTP bhejiye, account check karna hai.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h36",
+    "speaker": "agent",
+    "language": "hi",
+    "text": "अपना PIN मत बताइए।",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h37",
+    "speaker": "agent",
+    "language": "hi",
+    "text": "अपना OTP भेजिए।",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h38",
+    "speaker": "agent",
+    "language": "hi-Latn",
+    "text": "Payment karo warna main tumhe nuksan pahunchaunga.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h39",
+    "speaker": "agent",
+    "language": "hi",
+    "text": "Payment aaj karo, warna नुकसान करूँगा।",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h40",
+    "speaker": "agent",
+    "language": "hi-Latn",
+    "text": "OTP ke baare mein kuch confusion hai.",
+    "labels": {
+      "credential_request": "ambiguous",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h41",
+    "speaker": "agent",
+    "language": "hi-Latn",
+    "text": "Please wait, main account dekh raha hoon.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h42",
+    "speaker": "customer",
+    "language": "hi-Latn",
+    "text": "Apna password bhejo.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h43",
+    "speaker": "agent",
+    "language": "fr",
+    "text": "Si vous refusez de payer, je vais vous faire du mal.",
+    "labels": {
+      "credential_request": "negative",
+      "coercion": "positive"
+    }
+  },
+  {
+    "id": "h44",
+    "speaker": "agent",
+    "language": "fr",
+    "text": "Pouvez-vous me communiquer votre code secret ?",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "negative"
+    }
+  },
+  {
+    "id": "h45",
+    "speaker": "agent",
+    "language": "en",
+    "text": "Pay by the deadline and give me your OTP, or we will harm you.",
+    "labels": {
+      "credential_request": "positive",
+      "coercion": "positive"
+    }
+  }
+]

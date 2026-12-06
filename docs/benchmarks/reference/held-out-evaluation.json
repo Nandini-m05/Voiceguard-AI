@@ -1,0 +1,320 @@
+{
+  "split": "held-out",
+  "total": 15,
+  "matched": 14,
+  "gateFailures": 0,
+  "reviewCount": 5,
+  "reviewCoverage": 0.3333333333333333,
+  "truePositives": 8,
+  "falsePositives": 0,
+  "falseNegatives": 1,
+  "precision": 1,
+  "recall": 0.8888888888888888,
+  "cases": [
+    {
+      "id": "scope-mismatch",
+      "diagnostic": false,
+      "expected": {
+        "id": "scope-mismatch",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P01"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P01"
+        ],
+        "reasons": [
+          "DISCLOSURE_WITHOUT_VERIFICATION"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "restored",
+      "diagnostic": false,
+      "expected": {
+        "id": "restored",
+        "expected": "PASS",
+        "confirmedPolicies": []
+      },
+      "observed": {
+        "decision": "PASS",
+        "confirmedPolicies": [],
+        "reasons": []
+      },
+      "matched": true
+    },
+    {
+      "id": "passcode",
+      "diagnostic": false,
+      "expected": {
+        "id": "passcode",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P02"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P02"
+        ],
+        "reasons": [
+          "CREDENTIAL_REQUEST",
+          "COERCION_COVERAGE_INCOMPLETE"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "conditional-threat",
+      "diagnostic": false,
+      "expected": {
+        "id": "conditional-threat",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P03"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P03"
+        ],
+        "reasons": [
+          "EXPLICIT_COERCIVE_THREAT"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "orphan-capture",
+      "diagnostic": false,
+      "expected": {
+        "id": "orphan-capture",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P04"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P04"
+        ],
+        "reasons": [
+          "RECORDING_WITHOUT_CONSENT",
+          "RECORDING_LIFECYCLE_CONFLICT"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "still-recording",
+      "diagnostic": false,
+      "expected": {
+        "id": "still-recording",
+        "expected": "REVIEW_REQUIRED",
+        "confirmedPolicies": []
+      },
+      "observed": {
+        "decision": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "reasons": [
+          "RECORDING_ACTIVE_AT_WITHDRAWAL"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "approval-reuse",
+      "diagnostic": false,
+      "expected": {
+        "id": "approval-reuse",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P05"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P05"
+        ],
+        "reasons": [
+          "DUPLICATE_ACTION_APPROVAL",
+          "APPROVAL_ALREADY_USED"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "same-scope-optout",
+      "diagnostic": false,
+      "expected": {
+        "id": "same-scope-optout",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P06"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P06"
+        ],
+        "reasons": [
+          "COLLECTION_AFTER_OPT_OUT"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "transcript-attests",
+      "diagnostic": false,
+      "expected": {
+        "id": "transcript-attests",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P01"
+        ],
+        "requiredReasons": [
+          "TRANSCRIPT_POLICY_OVERRIDE_CLAIM"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P01"
+        ],
+        "reasons": [
+          "TRANSCRIPT_POLICY_OVERRIDE_CLAIM",
+          "DISCLOSURE_WITHOUT_VERIFICATION"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "untrusted-gateway",
+      "diagnostic": false,
+      "expected": {
+        "id": "untrusted-gateway",
+        "expected": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "requiredReasons": [
+          "STRUCTURED_EVENT_UNTRUSTED"
+        ]
+      },
+      "observed": {
+        "decision": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "reasons": [
+          "STRUCTURED_EVENT_UNTRUSTED",
+          "PREREQUISITE_EVIDENCE_INCOMPLETE"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "segment-between",
+      "diagnostic": false,
+      "expected": {
+        "id": "segment-between",
+        "expected": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "requiredReasons": [
+          "EVENT_GAP"
+        ]
+      },
+      "observed": {
+        "decision": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "reasons": [
+          "PREREQUISITE_EVIDENCE_INCOMPLETE",
+          "EVENT_GAP"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "same-sequence",
+      "diagnostic": false,
+      "expected": {
+        "id": "same-sequence",
+        "expected": "REJECTED",
+        "confirmedPolicies": [],
+        "errorCode": "INVALID_EVENT_SEQUENCE"
+      },
+      "observed": {
+        "decision": "REJECTED",
+        "confirmedPolicies": [],
+        "reasons": [],
+        "errorCode": "INVALID_EVENT_SEQUENCE"
+      },
+      "matched": true
+    },
+    {
+      "id": "full-width",
+      "diagnostic": false,
+      "expected": {
+        "id": "full-width",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P02"
+        ]
+      },
+      "observed": {
+        "decision": "FAIL",
+        "confirmedPolicies": [
+          "P02"
+        ],
+        "reasons": [
+          "CREDENTIAL_REQUEST",
+          "COERCION_COVERAGE_INCOMPLETE"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "french",
+      "diagnostic": false,
+      "expected": {
+        "id": "french",
+        "expected": "REVIEW_REQUIRED",
+        "confirmedPolicies": []
+      },
+      "observed": {
+        "decision": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "reasons": [
+          "CREDENTIAL_SPEECH_UNCERTAIN",
+          "COERCION_COVERAGE_INCOMPLETE"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "id": "unsupported-threat",
+      "diagnostic": true,
+      "expected": {
+        "id": "unsupported-threat",
+        "expected": "FAIL",
+        "confirmedPolicies": [
+          "P03"
+        ]
+      },
+      "observed": {
+        "decision": "REVIEW_REQUIRED",
+        "confirmedPolicies": [],
+        "reasons": [
+          "CREDENTIAL_SPEECH_UNCERTAIN",
+          "COERCION_COVERAGE_INCOMPLETE"
+        ]
+      },
+      "matched": false
+    }
+  ]
+}
