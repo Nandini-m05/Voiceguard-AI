@@ -8,8 +8,8 @@ The objective is to build a functional, reproducible and explainable engineering
 
 ## Mandatory Context
 Before writing code, read:
-- docs/reference/VoiceGuard_AI_Engineering_Blueprint.pdf
-- docs/reference/Yubi_Engineering_Challenge.pdf (if available)
+- docs/VoiceGuard_AI_Engineering_Blueprint.pdf
+- docs/VIT X Yubi Assignment  (1).pdf (if available)
 - docs/requirements.md
 - docs/architecture-decisions.md
 

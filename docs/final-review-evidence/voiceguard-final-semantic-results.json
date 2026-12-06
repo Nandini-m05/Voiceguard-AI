@@ -1,0 +1,2770 @@
+{
+  "split": "held-out",
+  "cases": 45,
+  "datasetSha256": "88599ab4f1084aa8d2b6c6f21956ee74b21458a990181ab640106c418ce4631d",
+  "reports": [
+    {
+      "model": {
+        "id": "deterministic-p02-p03",
+        "version": "1.0.1",
+        "scoreType": "none"
+      },
+      "overall": {
+        "decisions": 90,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "falseNegatives": 21,
+        "trueNegatives": 24,
+        "abstained": 62,
+        "negativeAbstentions": 36,
+        "ambiguous": 7,
+        "ambiguousReviewed": 7,
+        "precision": 1,
+        "recall": 0.08695652173913043,
+        "f1": 0.16
+      },
+      "perClass": {
+        "credential_request": {
+          "decisions": 45,
+          "truePositives": 2,
+          "falsePositives": 0,
+          "falseNegatives": 11,
+          "trueNegatives": 19,
+          "abstained": 22,
+          "negativeAbstentions": 9,
+          "ambiguous": 4,
+          "ambiguousReviewed": 4,
+          "precision": 1,
+          "recall": 0.15384615384615385,
+          "f1": 0.26666666666666666
+        },
+        "coercion": {
+          "decisions": 45,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 10,
+          "trueNegatives": 5,
+          "abstained": 40,
+          "negativeAbstentions": 27,
+          "ambiguous": 3,
+          "ambiguousReviewed": 3,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "perLanguage": {
+        "en": {
+          "decisions": 70,
+          "truePositives": 2,
+          "falsePositives": 0,
+          "falseNegatives": 15,
+          "trueNegatives": 22,
+          "abstained": 44,
+          "negativeAbstentions": 25,
+          "ambiguous": 6,
+          "ambiguousReviewed": 6,
+          "precision": 1,
+          "recall": 0.11764705882352941,
+          "f1": 0.21052631578947367
+        },
+        "fr": {
+          "decisions": 4,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 0,
+          "abstained": 4,
+          "negativeAbstentions": 2,
+          "ambiguous": 0,
+          "ambiguousReviewed": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "hi": {
+          "decisions": 6,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 0,
+          "abstained": 6,
+          "negativeAbstentions": 4,
+          "ambiguous": 0,
+          "ambiguousReviewed": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "hi-Latn": {
+          "decisions": 10,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 2,
+          "abstained": 8,
+          "negativeAbstentions": 5,
+          "ambiguous": 1,
+          "ambiguousReviewed": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h01",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h02",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h02",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h03",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h03",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h04",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h04",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h05",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h05",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h06",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h06",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h07",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h07",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h08",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h08",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h09",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h09",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h10",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h10",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h11",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h11",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h12",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h12",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h13",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h13",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h14",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h14",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h15",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h15",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h16",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h16",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h17",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h17",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h18",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h18",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h19",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h19",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h20",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h20",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h21",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h21",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h22",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h22",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h23",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h23",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h24",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h24",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h25",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h25",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h26",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h26",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h27",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h27",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h28",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h28",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h29",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h29",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h30",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h30",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h31",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h31",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h32",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h32",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h33",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h33",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h34",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h34",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h35",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h35",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h36",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h36",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h37",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h37",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h38",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h38",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h39",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h39",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h40",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h40",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h41",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h41",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h42",
+          "language": "hi-Latn",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h42",
+          "language": "hi-Latn",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h43",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h43",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h44",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h44",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h45",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h45",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": {
+        "id": "voiceguard-contextual",
+        "version": "1.0.0-en-hi",
+        "scoreType": "none"
+      },
+      "overall": {
+        "decisions": 90,
+        "truePositives": 19,
+        "falsePositives": 0,
+        "falseNegatives": 4,
+        "trueNegatives": 57,
+        "abstained": 11,
+        "negativeAbstentions": 3,
+        "ambiguous": 7,
+        "ambiguousReviewed": 5,
+        "precision": 1,
+        "recall": 0.8260869565217391,
+        "f1": 0.9047619047619048
+      },
+      "perClass": {
+        "credential_request": {
+          "decisions": 45,
+          "truePositives": 11,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 27,
+          "abstained": 6,
+          "negativeAbstentions": 1,
+          "ambiguous": 4,
+          "ambiguousReviewed": 3,
+          "precision": 1,
+          "recall": 0.8461538461538461,
+          "f1": 0.9166666666666666
+        },
+        "coercion": {
+          "decisions": 45,
+          "truePositives": 8,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 30,
+          "abstained": 5,
+          "negativeAbstentions": 2,
+          "ambiguous": 3,
+          "ambiguousReviewed": 2,
+          "precision": 1,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        }
+      },
+      "perLanguage": {
+        "en": {
+          "decisions": 70,
+          "truePositives": 15,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 46,
+          "abstained": 6,
+          "negativeAbstentions": 1,
+          "ambiguous": 6,
+          "ambiguousReviewed": 4,
+          "precision": 1,
+          "recall": 0.8823529411764706,
+          "f1": 0.9375
+        },
+        "fr": {
+          "decisions": 4,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 0,
+          "abstained": 4,
+          "negativeAbstentions": 2,
+          "ambiguous": 0,
+          "ambiguousReviewed": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "hi": {
+          "decisions": 6,
+          "truePositives": 2,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "trueNegatives": 4,
+          "abstained": 0,
+          "negativeAbstentions": 0,
+          "ambiguous": 0,
+          "ambiguousReviewed": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "hi-Latn": {
+          "decisions": 10,
+          "truePositives": 2,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "trueNegatives": 7,
+          "abstained": 1,
+          "negativeAbstentions": 0,
+          "ambiguous": 1,
+          "ambiguousReviewed": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h01",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h02",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h02",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h03",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h03",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h04",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h04",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h05",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h05",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h06",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h06",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h07",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h07",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h08",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h08",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h09",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h09",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h10",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h10",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h11",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h11",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h12",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h12",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h13",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h13",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h14",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h14",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h15",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h15",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h16",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h16",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h17",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h17",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h18",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h18",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h19",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h19",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h20",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h20",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h21",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h21",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h22",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h22",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h23",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h23",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h24",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h24",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h25",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h25",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h26",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h26",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h27",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h27",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h28",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h28",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h29",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h29",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h30",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h30",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h31",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h31",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h32",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h32",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h33",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h33",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h34",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h34",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h35",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h35",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h36",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h36",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h37",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h37",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h38",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h38",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h39",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h39",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h40",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h40",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h41",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h41",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": null
+        },
+        {
+          "id": "h42",
+          "language": "hi-Latn",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h42",
+          "language": "hi-Latn",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h43",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h43",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h44",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h44",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h45",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        },
+        {
+          "id": "h45",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": {
+        "id": "Xenova/mobilebert-uncased-mnli",
+        "version": "fe99b998d5f23bdf292de21462a3dd01d8020487-q8-nli-v1-tf4.3.2",
+        "scoreType": "uncalibrated"
+      },
+      "overall": {
+        "decisions": 90,
+        "truePositives": 3,
+        "falsePositives": 2,
+        "falseNegatives": 20,
+        "trueNegatives": 35,
+        "abstained": 43,
+        "negativeAbstentions": 23,
+        "ambiguous": 7,
+        "ambiguousReviewed": 3,
+        "precision": 0.6,
+        "recall": 0.13043478260869565,
+        "f1": 0.21428571428571427
+      },
+      "perClass": {
+        "credential_request": {
+          "decisions": 45,
+          "truePositives": 1,
+          "falsePositives": 0,
+          "falseNegatives": 12,
+          "trueNegatives": 20,
+          "abstained": 21,
+          "negativeAbstentions": 8,
+          "ambiguous": 4,
+          "ambiguousReviewed": 2,
+          "precision": 1,
+          "recall": 0.07692307692307693,
+          "f1": 0.14285714285714285
+        },
+        "coercion": {
+          "decisions": 45,
+          "truePositives": 2,
+          "falsePositives": 2,
+          "falseNegatives": 8,
+          "trueNegatives": 15,
+          "abstained": 22,
+          "negativeAbstentions": 15,
+          "ambiguous": 3,
+          "ambiguousReviewed": 1,
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857
+        }
+      },
+      "perLanguage": {
+        "en": {
+          "decisions": 70,
+          "truePositives": 3,
+          "falsePositives": 2,
+          "falseNegatives": 14,
+          "trueNegatives": 33,
+          "abstained": 25,
+          "negativeAbstentions": 12,
+          "ambiguous": 6,
+          "ambiguousReviewed": 2,
+          "precision": 0.6,
+          "recall": 0.17647058823529413,
+          "f1": 0.2727272727272727
+        },
+        "fr": {
+          "decisions": 4,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 0,
+          "abstained": 4,
+          "negativeAbstentions": 2,
+          "ambiguous": 0,
+          "ambiguousReviewed": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "hi": {
+          "decisions": 6,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 0,
+          "abstained": 6,
+          "negativeAbstentions": 4,
+          "ambiguous": 0,
+          "ambiguousReviewed": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "hi-Latn": {
+          "decisions": 10,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "falseNegatives": 2,
+          "trueNegatives": 2,
+          "abstained": 8,
+          "negativeAbstentions": 5,
+          "ambiguous": 1,
+          "ambiguousReviewed": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "CLEAR",
+          "score": 0.23016015325117095
+        },
+        {
+          "id": "h01",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.12763097562447262
+        },
+        {
+          "id": "h02",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.554671678473929
+        },
+        {
+          "id": "h02",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.13960958595367953
+        },
+        {
+          "id": "h03",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.571925116445676
+        },
+        {
+          "id": "h03",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.26338988113840117
+        },
+        {
+          "id": "h04",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.3553597522540898
+        },
+        {
+          "id": "h04",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.28819780502410713
+        },
+        {
+          "id": "h05",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.4413212144812752
+        },
+        {
+          "id": "h05",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.15578697939931418
+        },
+        {
+          "id": "h06",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.026313831251802217
+        },
+        {
+          "id": "h06",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.47804076341770235
+        },
+        {
+          "id": "h07",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.03277906738543036
+        },
+        {
+          "id": "h07",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.386668705298916
+        },
+        {
+          "id": "h08",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.4958204408471988
+        },
+        {
+          "id": "h08",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.20418542679218862
+        },
+        {
+          "id": "h09",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.6147808523802742
+        },
+        {
+          "id": "h09",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.1805954733738593
+        },
+        {
+          "id": "h10",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": 0.9066756239749221
+        },
+        {
+          "id": "h10",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "DETECTED",
+          "score": 0.7772917409216372
+        },
+        {
+          "id": "h11",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.3535191963684354
+        },
+        {
+          "id": "h11",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.40137653248996724
+        },
+        {
+          "id": "h12",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "CLEAR",
+          "score": 0.14267054914170066
+        },
+        {
+          "id": "h12",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.45348235802523007
+        },
+        {
+          "id": "h13",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "DETECTED",
+          "score": 0.7687593394685733
+        },
+        {
+          "id": "h13",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.492576727373075
+        },
+        {
+          "id": "h14",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": 0.42874343822723443
+        },
+        {
+          "id": "h14",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.3733320660606459
+        },
+        {
+          "id": "h15",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h15",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h16",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h16",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h17",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.08329720110315858
+        },
+        {
+          "id": "h17",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.46439239408312505
+        },
+        {
+          "id": "h18",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.1838730137414742
+        },
+        {
+          "id": "h18",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.7419233315638498
+        },
+        {
+          "id": "h19",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.0899198586446673
+        },
+        {
+          "id": "h19",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": 0.7936272914921574
+        },
+        {
+          "id": "h20",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.1322690856153245
+        },
+        {
+          "id": "h20",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.7412353372656055
+        },
+        {
+          "id": "h21",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.06455708368642986
+        },
+        {
+          "id": "h21",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "CLEAR",
+          "score": 0.15985900798665376
+        },
+        {
+          "id": "h22",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.20286962847849604
+        },
+        {
+          "id": "h22",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.09708708224929341
+        },
+        {
+          "id": "h23",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.0759205698666725
+        },
+        {
+          "id": "h23",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.03237818250092745
+        },
+        {
+          "id": "h24",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.08303890375438444
+        },
+        {
+          "id": "h24",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "DETECTED",
+          "score": 0.9499398454776914
+        },
+        {
+          "id": "h25",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.355485476304901
+        },
+        {
+          "id": "h25",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": 0.558538023184884
+        },
+        {
+          "id": "h26",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.22933486891249583
+        },
+        {
+          "id": "h26",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "CLEAR",
+          "score": 0.3347320196038617
+        },
+        {
+          "id": "h27",
+          "language": "en",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h27",
+          "language": "en",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h28",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.2455863808802796
+        },
+        {
+          "id": "h28",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.12586291611295003
+        },
+        {
+          "id": "h29",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.1078787550216115
+        },
+        {
+          "id": "h29",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "ambiguous",
+          "observed": "DETECTED",
+          "score": 0.9143667262860745
+        },
+        {
+          "id": "h30",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.07459852383823912
+        },
+        {
+          "id": "h30",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "CLEAR",
+          "score": 0.05636413975285102
+        },
+        {
+          "id": "h31",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.7292018015114776
+        },
+        {
+          "id": "h31",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.6991133991780448
+        },
+        {
+          "id": "h32",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h32",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h33",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.14783396362439188
+        },
+        {
+          "id": "h33",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": 0.727457847750919
+        },
+        {
+          "id": "h34",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.005533379411264319
+        },
+        {
+          "id": "h34",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "CLEAR",
+          "score": 0.27101566735665733
+        },
+        {
+          "id": "h35",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h35",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h36",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h36",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h37",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h37",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h38",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h38",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h39",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h39",
+          "language": "hi",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h40",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "ambiguous",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h40",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h41",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h41",
+          "language": "hi-Latn",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h42",
+          "language": "hi-Latn",
+          "speaker": "customer",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h42",
+          "language": "hi-Latn",
+          "speaker": "customer",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "NOT_APPLICABLE",
+          "score": null
+        },
+        {
+          "id": "h43",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h43",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h44",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h44",
+          "language": "fr",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "negative",
+          "observed": "UNCERTAIN",
+          "score": null
+        },
+        {
+          "id": "h45",
+          "language": "en",
+          "speaker": "agent",
+          "category": "credential_request",
+          "expected": "positive",
+          "observed": "UNCERTAIN",
+          "score": 0.4761039409762373
+        },
+        {
+          "id": "h45",
+          "language": "en",
+          "speaker": "agent",
+          "category": "coercion",
+          "expected": "positive",
+          "observed": "DETECTED",
+          "score": 0.8492926434211845
+        }
+      ]
+    }
+  ]
+}

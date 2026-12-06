@@ -1,0 +1,17 @@
+{
+  "command": "docker compose up --build --abort-on-container-exit --exit-code-from evaluate evaluate",
+  "elapsedMs": 670.061,
+  "exitCode": 1,
+  "environment": {
+    "node": "v24.19.0",
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "logicalCPUs": 20,
+    "physicalMemoryBytes": 25463480320,
+    "sourceRevision": null
+  },
+  "targetMs": 180000,
+  "accepted": false
+}

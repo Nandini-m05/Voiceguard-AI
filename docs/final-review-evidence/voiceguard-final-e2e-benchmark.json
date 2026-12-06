@@ -1,0 +1,114 @@
+{
+  "mode": "end-to-end",
+  "engineVersion": "1.0.2",
+  "environment": {
+    "node": "v24.19.0",
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "logicalCPUs": 20,
+    "physicalMemoryBytes": 25463480320,
+    "sourceRevision": null
+  },
+  "count": 1000,
+  "seed": 20261204,
+  "rate": 25,
+  "concurrency": 16,
+  "pollMs": 100,
+  "verify": true,
+  "completed": 1000,
+  "failures": 0,
+  "errorSamples": [],
+  "elapsedMs": 40126.0367,
+  "measuredArrivalRate": 24.996115280912687,
+  "completedPerSecond": 24.92147448990396,
+  "clientPeakRssKiB": 130116,
+  "apiWorkerPeakRssKiB": 109352,
+  "latencyMs": {
+    "ack": {
+      "count": 1000,
+      "p50": 17.842175,
+      "p95": 29.409279,
+      "p99": 35.422207,
+      "max": 88.604671
+    },
+    "completion": {
+      "count": 1000,
+      "p50": 145.489919,
+      "p95": 181.403647,
+      "p99": 266.731519,
+      "max": 296.222719
+    },
+    "queue": {
+      "count": 1000,
+      "p50": 43.319295,
+      "p95": 114.294783,
+      "p99": 121.962495,
+      "max": 145.096703
+    },
+    "engine": {
+      "count": 1000,
+      "p50": 0.488703,
+      "p95": 0.716287,
+      "p99": 0.994303,
+      "max": 2.205695
+    },
+    "processing": {
+      "count": 1000,
+      "p50": 15.867903,
+      "p95": 44.597247,
+      "p99": 64.618495,
+      "max": 105.775103
+    },
+    "overhead": {
+      "count": 1000,
+      "p50": 15.376383,
+      "p95": 44.204031,
+      "p99": 64.192511,
+      "max": 105.119743
+    },
+    "startLag": {
+      "count": 1000,
+      "p50": 2.807807,
+      "p95": 12.853247,
+      "p99": 14.680063,
+      "max": 26.755071
+    }
+  },
+  "database": {
+    "version": "18.7",
+    "selectOneMs": {
+      "count": 25,
+      "p50": 1.017343,
+      "p95": 1.362943,
+      "p99": 2.134015,
+      "max": 2.134015
+    }
+  },
+  "quality": {
+    "matched": 1000,
+    "reviewCoverage": 0.4,
+    "truePositives": 534,
+    "falsePositives": 0,
+    "falseNegatives": 0,
+    "criticalFalseNegatives": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "invariants": [
+    "idempotent duplicate",
+    "conflicting payload rejected",
+    "confirmed disclosure preserved",
+    "incomplete evidence reviewed",
+    "review history append-only",
+    "invalid sequence rejected"
+  ],
+  "invariantFailure": null,
+  "targets": {
+    "sustainedCallsPerSecond": 25,
+    "sustainedTargetPassed": true
+  },
+  "accepted": true
+}

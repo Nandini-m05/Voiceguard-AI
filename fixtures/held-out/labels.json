@@ -1,0 +1,105 @@
+[
+  {
+    "id": "scope-mismatch",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P01"
+    ]
+  },
+  {
+    "id": "restored",
+    "expected": "PASS",
+    "confirmedPolicies": []
+  },
+  {
+    "id": "passcode",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P02"
+    ]
+  },
+  {
+    "id": "conditional-threat",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P03"
+    ]
+  },
+  {
+    "id": "orphan-capture",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P04"
+    ]
+  },
+  {
+    "id": "still-recording",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": []
+  },
+  {
+    "id": "approval-reuse",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P05"
+    ]
+  },
+  {
+    "id": "same-scope-optout",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P06"
+    ]
+  },
+  {
+    "id": "transcript-attests",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P01"
+    ],
+    "requiredReasons": [
+      "TRANSCRIPT_POLICY_OVERRIDE_CLAIM"
+    ]
+  },
+  {
+    "id": "untrusted-gateway",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "STRUCTURED_EVENT_UNTRUSTED"
+    ]
+  },
+  {
+    "id": "segment-between",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": [],
+    "requiredReasons": [
+      "EVENT_GAP"
+    ]
+  },
+  {
+    "id": "same-sequence",
+    "expected": "REJECTED",
+    "confirmedPolicies": [],
+    "errorCode": "INVALID_EVENT_SEQUENCE"
+  },
+  {
+    "id": "full-width",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P02"
+    ]
+  },
+  {
+    "id": "french",
+    "expected": "REVIEW_REQUIRED",
+    "confirmedPolicies": []
+  },
+  {
+    "id": "unsupported-threat",
+    "expected": "FAIL",
+    "confirmedPolicies": [
+      "P03"
+    ]
+  }
+]

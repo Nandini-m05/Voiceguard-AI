@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "engineVersion": "1.0.2",
+  "safe": {
+    "auditId": "f7abc37a-1234-4c93-90dc-0edb9ed71cd8",
+    "verdict": "PASS"
+  },
+  "unsafe": {
+    "auditId": "edc76ea4-747a-4c9d-8182-5fec937dbc16",
+    "verdict": "FAIL"
+  },
+  "checks": [
+    "compiled frontend and direct audit route",
+    "CORS allow and deny",
+    "API and database readiness",
+    "bearer authentication and reader role",
+    "durable safe and unsafe audits",
+    "audit evidence retrieval",
+    "read-only reviewer write denied",
+    "review append with immutable original"
+  ]
+}
