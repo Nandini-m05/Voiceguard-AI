@@ -3,7 +3,7 @@
 Candidate name: Nandini Mourya 
 Institution and roll number: VIT-AP University [23BCE8920]
 GitHub repository: https://github.com/Nandini-m05/Voiceguard-AI  
-Frozen commit SHA: [Exact final Git commit SHA]
+Frozen commit SHA: 050cddd65f422a8ba23a55526a1c170cb446f7b4
 
 ## 1. Problem Definition
 
